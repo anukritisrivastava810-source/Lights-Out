@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lights Out! - F1 Reaction Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- FRONT PAGE -->
+    <div id="frontPage" class="screen active">
+        <img src="WhatsApp_Image_2026-02-08_at_16.05.07-removebg-preview.png" alt="Makeathon" class="corner-logo top-left">
+        <img src="WhatsApp_Image_2026-02-08_at_16.05.54-removebg-preview.png" alt="Hacker" class="corner-logo top-right">
+        
+        <div class="front-content">
+            <h1 class="game-title">LIGHTS OUT!</h1>
+            <p class="subtitle">Test Your F1 Reaction Speed</p>
+            
+            <div class="car-container">
+                <img src="_-5-removebg-preview.png" alt="F1 Car" class="f1-car">
+            </div>
+            
+            <button id="startRaceBtn" class="race-button">START RACE</button>
+            
+            <div class="game-info">
+                <p>🏁 3 Rounds • Increasing Difficulty</p>
+                <p>⚡ React when lights go GREEN</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- GAME SCREEN -->
+    <div id="gameScreen" class="screen">
+        <div class="game-container">
+            <div class="round-info">
+                <span id="currentRound">Round 1</span>
+                <span id="difficulty">EASY</span>
+            </div>
+            
+            <div class="lights-container">
+                <div class="light red" id="redLight"></div>
+                <div class="light yellow" id="yellowLight"></div>
+                <div class="light orange" id="orangeLight"></div>
+                <div class="light green" id="greenLight"></div>
+            </div>
+            
+            <div id="statusMessage" class="status-message"></div>
+            
+            <div id="tapZone" class="tap-zone">
+                <p class="tap-instruction">TAP ANYWHERE WHEN GREEN!</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- RESULTS SCREEN -->
+    <div id="resultsScreen" class="screen">
+        <div class="results-content">
+            <h2 class="results-title">RACE COMPLETE</h2>
+            
+            <div class="final-score">
+                <div class="score-circle">
+                    <span id="finalScore" class="score-number">0</span>
+                    <span class="score-divider">/</span>
+                    <span class="score-total">3</span>
+                </div>
+            </div>
+            
+            <p id="motivationalMessage" class="motivational-message"></p>
+            
+            <div class="round-results">
+                <h3>Round Results</h3>
+                <div id="roundResultsList"></div>
+            </div>
+            
+            <button id="playAgainBtn" class="race-button">PLAY AGAIN</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
